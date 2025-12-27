@@ -8,18 +8,10 @@ class TutupBukuDetail extends Model
 {
     protected $fillable = [
         'tutup_buku_id',
-        'barang_id',
-        'stok_awal',
+        'nama_barang',
+        'jumlah_awal',
         'terjual',
-        'stok_akhir',
+        'sisa',
         'subtotal'
     ];
-
-    public function tutupBuku(){
-        return $this->belongsTo(TutupBuku::class);
-    }
-
-    public function barang(){
-        return $this->belongsTo(Barang::class);
-    }
 }

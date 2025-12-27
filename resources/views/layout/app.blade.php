@@ -10,6 +10,7 @@
     <div class="container">
         <span class="navbar-brand">Tutup Buku Harian</span>
         <div>
+            <a href="{{ route('barang-harian.create') }}" class="btn btn-light btn-sm">Tambah Barang</a>
             <a href="{{ route('tutup-buku.create') }}" class="btn btn-light btn-sm">Tutup Buku</a>
             <a href="{{ route('tutup-buku.index') }}" class="btn btn-light btn-sm">Laporan</a>
         </div>

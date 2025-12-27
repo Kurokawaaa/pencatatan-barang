@@ -10,14 +10,12 @@ return new class extends Migration {
         Schema::create('tutup_buku_details', function (Blueprint $table) {
             $table->id();
             $table->foreignId('tutup_buku_id')->constrained()->cascadeOnDelete();
-            $table->foreignId('barang_id')->constrained()->cascadeOnDelete();
-            $table->integer('stok_awal');
+            $table->string('nama_barang');
+            $table->integer('jumlah_awal');
             $table->integer('terjual');
-            $table->integer('stok_akhir');
+            $table->integer('sisa');
             $table->integer('subtotal');
             $table->timestamps();
-
-            $table->unique(['tutup_buku_id', 'barang_id']);
         });
 
     }
